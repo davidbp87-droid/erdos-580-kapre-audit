@@ -7,6 +7,30 @@ Code cloned at commit 7b828ca48b79d3bcec9910a2145bc0064c4ba86f into
 check_trace.py, test_cases.py, SharedNeighbor.lean, TreeCapacity.lean,
 expected.json, replay.txt, through21.md).
 
+## Reproduction records
+
+Added 2026-12-21 in response to the erdosproblemaday review of
+submission 38uzz4 (PARTIAL: "please add the logs or hashes you used"):
+
+- [`logs/REPLAY_LOG.md`](logs/REPLAY_LOG.md) — step-by-step record of
+  the approved execution replay: tests, census, C++ search in two
+  builds (-O3 and UBSan), trace checking, and the Lean build, with
+  timings and the exact source commit.
+- [`logs/summary.tsv`](logs/summary.tsv) — per-target counts
+  (tree types, residual, cycle cases, search nodes, maximum nodes,
+  exterior-path splits), census/search wall and user times, and the
+  regenerated input/trace SHA-256 hashes.
+- [`logs/hashes.txt`](logs/hashes.txt) — the six regenerated
+  SHA-256 values (input cases and traces for targets 14, 15, 16),
+  all matching Kapre's `expected.json` / `replay.txt` exactly.
+
+The regenerated cases/trace files themselves are not vendored here;
+regenerate them from Kapre's repository at the commit above and
+compare against `logs/hashes.txt`. Note the "Execution blocker" and
+first "Verdict" sections below describe the initial static-only
+phase; they are superseded by "Execution replay" and "Updated
+verdict" at the end of this file (REPRODUCED).
+
 ## Execution blocker
 The cloned content failed an execution-risk check in this environment.
 Per instructions, none of Kapre's code was run, compiled, imported or

@@ -1,0 +1,18 @@
+Kapre Erdős #580 audit — regenerated artefact SHA-256 (2026-12-20/21)
+Source commit: 7b828ca48b79d3bcec9910a2145bc0064c4ba86f
+Repository: https://github.com/sarveshkapre/discoveries
+Directory in that repository: solves/erdos-tree-orders/
+
+Input (census cases) files, regenerated in our run:
+576e35c7bb5c03d1fc184b72789199d739088edad3362d15d4ce3dfb6caa5ec6  cases14.txt
+60eb05c4961c60477a6faa6d521e6135c6a03e7fa8cf1c57daf6a9539ac9fd55  cases15.txt
+4c35b748f5c713d2201a44e382d12175218cb75a2a4dc7408bd0defeca05e5b7  cases16.txt
+
+Trace files, regenerated in our run (-O3 build; UBSan build byte-identical):
+08e6e427197152ad99b428f7cc0d8073c12fd7da098b3a11e72f0a39c06d64c0  trace14.txt
+7dd7b99ab3ae471377dbf2670788ac47fbbd4eb408c3e7c012637341de2173da  trace15.txt
+05d0fae9d870025b460e41b181afc6cef334c62f53b05ebc2c595045554535dd  trace16.txt
+
+All six hashes match expected.json / replay.txt in Kapre's repository
+exactly. The regenerated cases/trace files themselves are not vendored
+here; regenerate them from the commit above and compare with these hashes.
